@@ -1,5 +1,31 @@
 # Java-Casos-Practicos
 
+> **Recopilación con fines de estudio.** Gran parte de este código no es mío: lo reuní mientras aprendía, para estudiarlo y tenerlo a mano. El crédito es de sus autores, que aparecen abajo, y les agradezco compartir su trabajo con la comunidad. Si quieres aprender con este material, ve a la fuente original. — [Rafael Reyes](https://github.com/rafareyesarq)
+
+## Créditos y agradecimientos
+
+| Autor o fuente | Qué hay de su trabajo en este repo | Original |
+| --- | --- | --- |
+| **The Algorithms** y sus colaboradores | Código de los paquetes `com.thealgorithms…`. Los nombres de cada colaborador están en la etiqueta `@author` de cada archivo | [github.com/TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) (licencia MIT) |
+| **picodotdev** (*Blog Bitix*) | Ejemplos de los paquetes `io.github.picodotdev…` | [github.com/picodotdev](https://github.com/picodotdev) |
+| **Gayle Laakmann McDowell**, *Cracking the Coding Interview* | Carpetas cuyos nombres y ejercicios coinciden con los capítulos y preguntas del libro (`Ch …`, `Q…`) | — |
+| **Kaushik Gopal** y colaboradores | `RxJava-Android-Samples-master` | [github.com/kaushikgopal/RxJava-Android-Samples](https://github.com/kaushikgopal/RxJava-Android-Samples) |
+| **RealWorld** (gothinkster) | `realworld-main` | [github.com/gothinkster/realworld](https://github.com/gothinkster/realworld) |
+| **IngEspino** | `ChatSwing`, `DemoJList`, `DemoListener6`, `EstructurasCiclos`, `Multitarea`, `Ventana`, `cap03.demo`, `cap04.demo` | — |
+| **JuanDMeGon** | `Aeronautica` | — |
+| **jaguilar** | `SwingSleep` (`madth3.swing`) | — |
+
+De mi autoría: `Matrices ej Excel` (paquete `com.co.ao`). Otras carpetas, como `Configuracion`, `Libro`, `ProgramaSCD1027`, `Salud`, `Storybook`, `WebAPI-JAVA`, `businessRule`, `person`, `product`, `user` y `taller-alejandro`, no tienen autor identificado.
+
+Si reconoces tu trabajo aquí y no aparece tu nombre, **abre un *issue*** y lo agrego o retiro el material, como prefieras.
+
+**Licencias:** cada parte conserva la licencia de su autor. Antes de reutilizar algo, revisa la licencia en la fuente original.
+
+---
+
+*Lo que sigue es la descripción original del repo.*
+
+
 # Proposito
 Desarrollar soluciones de software para resolver problemas en diversos contextos utilizando lenguaje java.
 #Contenido 
